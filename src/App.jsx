@@ -4,26 +4,7 @@ import AddTask from "./AddTask";
 import { v4 } from "uuid";
 
 function App() {
-  const [tasks, setTasks] = useState([
-    {
-      id: 1,
-      title: "Estudar Programação",
-      descricao: "Estudar react",
-      isCompleted: false,
-    },
-    {
-      id: 2,
-      title: "Estudar inglês",
-      descricao: "Praticar fluencia",
-      isCompleted: false,
-    },
-    {
-      id: 3,
-      title: "Estudar Matemática",
-      descricao: "Estudar calculos simples",
-      isCompleted: false,
-    },
-  ]);
+  const [tasks, setTasks] = useState([]);
 
   function onTaskClick(taskId) {
     const newTask = tasks.map((task) => {
